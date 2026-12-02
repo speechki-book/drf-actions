@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/drf-actions)](https://pypi.org/project/drf-actions/)
 [![Python versions](https://img.shields.io/pypi/pyversions/drf-actions)](https://pypi.org/project/drf-actions/)
-[![Django](https://img.shields.io/badge/django-4.2%20%7C%205.2-0C4B33)](https://pypi.org/project/drf-actions/)
+[![Django](https://img.shields.io/badge/django-5.2-0C4B33)](https://pypi.org/project/drf-actions/)
 [![Tests](https://github.com/speechki-book/drf-actions/actions/workflows/tests.yml/badge.svg)](https://github.com/speechki-book/drf-actions/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/speechki-book/drf-actions/blob/master/LICENSE)
 
@@ -20,7 +20,7 @@ Because the journal is populated by database triggers (not Django signals), it c
 ## Requirements
 
 - Python 3.10+
-- Django 4.2 / 5.x (5.2 LTS is the primary target)
+- Django 5.2 LTS (>= 5.2.20)
 - Django REST Framework 3.16+
 - PostgreSQL (the event journal is populated by native PG triggers)
 
