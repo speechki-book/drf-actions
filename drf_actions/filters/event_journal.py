@@ -4,7 +4,6 @@ from drf_actions.models import EventJournal
 
 
 class EventJournalFilterSet(FilterSet):
-
     class Meta:
         model = EventJournal
         fields = {
